@@ -19,6 +19,7 @@ revealjs-plugins:
 <video data-autoplay id="video">
 </video>
 
+<script src="camera.js"></script>
 <script>
 startCam();
 </script>
