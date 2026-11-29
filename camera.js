@@ -4,8 +4,11 @@ const startCam = () => {
     const video = document.getElementById("video");
     console.log("starting video");
 
-    // validate video element
-    if (navigator.mediaDevices.getUserMedia) {
+    if (!video) {
+        return;
+    }
+
+    if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
         navigator.mediaDevices
             .getUserMedia({ video: true })
             .then((stream) => {
